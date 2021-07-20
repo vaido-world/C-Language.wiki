@@ -1,3 +1,4 @@
+**Example**
 ```
 tmp = realloc(orig, newsize);
 if (tmp == NULL)
