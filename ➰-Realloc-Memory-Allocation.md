@@ -24,4 +24,5 @@ else
 > For some programs this may not matter (e.g. if you're just going to terminate and abort the entire 
 > operation on allocation failures, which may or may not be acceptable practice, and which is a whole 
 > topic in itself) but in general you need to first store the result of realloc to a separate temp 
-> variable, and only overwrite the original pointer variable after you check that it succeeded.
+> variable, and only overwrite the original pointer variable after you check that it succeeded. [[source]](https://stackoverflow.com/questions/38213123/is-it-good-coding-practice-to-assign-the-address-returned-by-realloc-to-the-sa/38213241#38213241)
+
