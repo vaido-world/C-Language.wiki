@@ -40,4 +40,4 @@ else
 
 **Useful comment #3**
 > realloc on failure keeps the original pointer and size. realloc on success may not (and often does 
-not) return the exact same pointer as the input. [[https://stackoverflow.com/questions/44789295/correct-use-of-realloc/44789441#44789441]](https://stackoverflow.com/questions/44789295/correct-use-of-realloc/44789441#44789441)
+not) return the exact same pointer as the input. [[source]](https://stackoverflow.com/questions/44789295/correct-use-of-realloc/44789441#44789441)
