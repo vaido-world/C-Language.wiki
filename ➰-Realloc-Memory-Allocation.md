@@ -10,3 +10,8 @@ else
     orig = tmp;
 }
 ```
+### realloc
+**Examination**
+> On success, returns the pointer to the beginning of newly allocated memory.  
+> To avoid a memory leak, the returned pointer must be deallocated with free() or realloc().  
+> On failure, returns a null pointer.  
