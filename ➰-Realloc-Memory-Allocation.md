@@ -10,6 +10,10 @@ else
     orig = tmp;
 }
 ```
+
+**Example of implementation**  
+https://github.com/vaido-world/C-Language-Tutorial/blob/master/README.md#backlashes-conversion
+
 ### realloc
 **Examination**
 > **On success**, returns the pointer to the beginning of newly allocated memory.  
