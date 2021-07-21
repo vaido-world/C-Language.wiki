@@ -12,7 +12,7 @@ else
 ```
 
 **Example of implementation**  
-https://github.com/vaido-world/C-Language-Tutorial/blob/master/README.md#backlashes-conversion
+https://github.com/vaido-world/C-Language-Tutorial/blob/master/README.md#backlashes_conversion_in_asciic
 
 ### realloc
 **Examination**
