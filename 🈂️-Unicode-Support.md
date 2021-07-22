@@ -37,7 +37,7 @@ https://stackoverflow.com/questions/50603067/using-code-page-437-and-setlocale-a
 int main(void)
    {
    setlocale(LC_ALL, ".437");
-   wchar_t * smiley = L"įšįėų ☺ ☻ ♥ ♦ ♣ ♠ ♫ ☼ ► ◄ ↕ ‼ ¶ § ▬ ↨ ↑ ↓ → ← ∟ ↔ ▲ ▼";   
+   wchar_t * smiley = L"įšįėų ☺ ☻ ♥ ♦ ♣ ♠ ♫ ☼ ► ◄ ↕ ‼ ¶ § ▬ ↨ ↑ ↓ → ← ∟ ↔ ▲ ▼ ♂ ♀ ‼";   
    wprintf(L"[%s]\n", smiley);
 
 
