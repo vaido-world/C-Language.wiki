@@ -23,6 +23,9 @@ https://stackoverflow.com/questions/14083706/iterating-through-a-char-array-with
 https://stackoverflow.com/questions/23915322/printing-a-smiley-using-c-in-netbeans
 ☺
 
+https://stackoverflow.com/questions/50603067/using-code-page-437-and-setlocale-at-the-same-time
+
+
 ```
 #include <stdio.h>
 #include <stdlib.h>
