@@ -25,7 +25,7 @@ https://stackoverflow.com/questions/23915322/printing-a-smiley-using-c-in-netbea
 
 https://stackoverflow.com/questions/50603067/using-code-page-437-and-setlocale-at-the-same-time
 
-
+### [Code page 437](https://en.wikipedia.org/wiki/Code_page_437)
 ```
 #include <stdio.h>
 #include <stdlib.h>
