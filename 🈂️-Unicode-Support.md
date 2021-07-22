@@ -17,4 +17,7 @@ int main()
 }
 ```
 
+https://stackoverflow.com/questions/23915322/printing-a-smiley-using-c-in-netbeans
+☺
+
 https://stackoverflow.com/questions/14083706/iterating-through-a-char-array-with-non-standard-chars/14083757#14083757
