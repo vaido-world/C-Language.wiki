@@ -23,7 +23,25 @@ https://stackoverflow.com/questions/14083706/iterating-through-a-char-array-with
 https://stackoverflow.com/questions/23915322/printing-a-smiley-using-c-in-netbeans
 ☺
 
-### 
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+#include <locale.h>
+#include <wchar.h>
+#include <time.h>
+int main(void)
+   {
+   setlocale(LC_ALL, ".437");
+   wchar_t * smiley = L"įšįėų☺";   
+   wprintf(L"[%s]\n", smiley);
+
+   return(0);
+   }
+```
+
+### Ways to set the code page in C 
 ```
 
 setlocale(LC_ALL, "");
