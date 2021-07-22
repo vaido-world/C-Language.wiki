@@ -44,6 +44,28 @@ int main(void)
    }
 ```
 
+### List all the characters in the range.
+```
+#include <stdio.h>
+#include <locale.h>
+
+#ifndef __STDC_ISO_10646__
+#error "Oops, our wide chars are not Unicode codepoints, sorry!"
+#endif
+int main()
+{
+        int i;
+        setlocale(LC_ALL, "");
+
+        for (i = 0; i < 0xffff; i++) {
+                printf("%x - %lc\n", i, i);
+        }
+
+        return 0;
+}
+```
+Source: https://stackoverflow.com/questions/25033430/how-to-iterate-through-unicode-characters-and-print-them-on-the-screen-with-prin/25035638#25035638
+
 ### Ways to set the code page in C 
 https://docs.microsoft.com/en-us/windows/win32/intl/code-page-identifiers
 ```
