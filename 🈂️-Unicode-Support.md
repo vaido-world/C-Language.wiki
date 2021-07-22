@@ -40,6 +40,11 @@ int main(void)
    wchar_t * smiley = L"įšįėų ☺ ☻ ♥ ♦ ♣ ♠ ♫ ☼ ► ◄ ↕ ‼ ¶ § ▬ ↨ ↑ ↓ → ← ∟ ↔ ▲ ▼";   
    wprintf(L"[%s]\n", smiley);
 
+
+   setlocale(LC_ALL, ".1251");
+   wchar_t * symbols = L"įšįėų ©°×";   
+   wprintf(L"[%s]\n", symbols);
+
    return(0);
    }
 ```
@@ -58,6 +63,8 @@ int main()
         setlocale(LC_ALL, "");
 
         for (i = 0; i < 0xffff; i++) {
+		// Find specific character 
+		// if ( (wchar_t)i == 'c') printf("%x - %lc\n", i, i);
                 printf("%x - %lc\n", i, i);
         }
 
