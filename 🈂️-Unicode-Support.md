@@ -22,3 +22,11 @@ https://stackoverflow.com/questions/14083706/iterating-through-a-char-array-with
 ### Emoji support
 https://stackoverflow.com/questions/23915322/printing-a-smiley-using-c-in-netbeans
 ☺
+
+### 
+```
+
+setlocale(LC_ALL, "");
+setlocale(LC_ALL, ".65001");
+char* res = setlocale(LC_ALL, ".UTF8");
+```
