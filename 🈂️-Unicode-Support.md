@@ -45,6 +45,7 @@ int main(void)
 ```
 
 ### Ways to set the code page in C 
+https://docs.microsoft.com/en-us/windows/win32/intl/code-page-identifiers
 ```
 
 setlocale(LC_ALL, "");
