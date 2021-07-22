@@ -1,0 +1,20 @@
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <wchar.h>
+#include <locale.h>
+
+int main()
+{
+    const wchar_t hmm[] = L"äö";
+
+    setlocale(LC_ALL, "");
+    wprintf(L"%ls\n", hmm);
+    wprintf(L"%lc\n", hmm[0]);
+    wprintf(L"%i\n", wcslen(hmm));
+
+    return 0;
+}
+```
+
+https://stackoverflow.com/questions/14083706/iterating-through-a-char-array-with-non-standard-chars/14083757#14083757
