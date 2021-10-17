@@ -3,7 +3,6 @@ Example includes awareness of the `\0` Termination NULL symbol for Strings.
 
 
 ```
-// tcc -b -run heap_dynamic_array_dynamic_strings.c
 #include <stdio.h>
 #include <stdlib.h>
 
