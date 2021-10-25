@@ -3,6 +3,9 @@ Below is the ASCII character table, including descriptions of the first 32 chara
 
 ASCII was originally designed for use with teletypes, and so the descriptions are somewhat obscure and their use is frequently not as intended.  
 
+Dec  = Decimal Value  
+Char = Character  
+
 |Dec | Char                         |  Dec |  Char  |  Dec | Char   |  Dec | Char  |
 |----|:-----:                       |  ----| :-----:|  ----|:-----:   |  ----|:------: |
 |  0 | NUL (null)                   |   32 |  SPACE |   64 | @      |   96 | `     |
