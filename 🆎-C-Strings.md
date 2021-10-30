@@ -13,7 +13,7 @@ char[10] variableName;
 
 char variableName = "123456789";
 ```
-> ❕ Note: Does the variable really does not require to append string terminator?
+> ❕ Note: Does the variable really does not require to append a string terminator at the end?
 ```
 // Initialisation of the String Data Type
 // Declares 4 bytes of String.
