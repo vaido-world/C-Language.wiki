@@ -16,7 +16,7 @@
 
 ```
 
-## Printing version of the C standard the compiler will use.
+## Printing version of the C standard in use.
 ```
 #include <stdio.h>
 int main(){
