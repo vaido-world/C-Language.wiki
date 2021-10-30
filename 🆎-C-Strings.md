@@ -3,7 +3,22 @@
 
 String data type is a character array that is commonly referred as a string of characters or a sequence of characters.
 
-### Stack Example
+#### Stack Example
 In this example, the variable is allocated on the Stack Memory via Stack Memory allocation method.
+```
+// Declaration of the String Data Type in C that is not mutable on runtime.
+// 1 char = 1 byte
+// Declares 10 bytes of String.
+char[10];
+
+
+// Initialisation of the String Data Type
+// Declares 4 bytes of String.
+char str[4] = {‘G’, ‘f’, ‘G’, '\0'}; /* '\0' is string terminator */
+
+```
+
+
+#### Heap Example
 
 https://www.geeksforgeeks.org/storage-for-strings-in-c/
