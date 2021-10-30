@@ -1,4 +1,4 @@
-## Conditional C Macros 
+## Conditional C Macro
 
 ```
 // Comments on your silly C compiler
