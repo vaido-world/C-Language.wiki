@@ -9,9 +9,9 @@ In this example, the variable is allocated on the Stack Memory via Stack Memory 
 // Declaration of the String Data Type in C that is not mutable on runtime.
 // 1 char = 1 byte
 // Declares 10 bytes of String (char array).
-char[10];
+char[10] variableName;
 
-char[10];
+char variableName = "123456789";
 
 
 
