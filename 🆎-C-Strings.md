@@ -12,14 +12,15 @@ In this example, the variable is allocated on the Stack Memory via Stack Memory 
 char[10] variableName;
 
 char variableName = "123456789";
-
-
-
+```
+> ❕ Note: Does the variable really does not require to append string terminator?
+```
 // Initialisation of the String Data Type
 // Declares 4 bytes of String.
 char str[4] = {‘G’, ‘f’, ‘G’, '\0'}; /* '\0' is string terminator */
 ```
-❕ Note: 
+> ❕ Note: I can't remember the name of this declaration.
+
 
 #### Heap Example
 
