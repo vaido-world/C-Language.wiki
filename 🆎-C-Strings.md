@@ -15,9 +15,8 @@ char[10];
 // Initialisation of the String Data Type
 // Declares 4 bytes of String.
 char str[4] = {‘G’, ‘f’, ‘G’, '\0'}; /* '\0' is string terminator */
-
 ```
-
+❕ Note: 
 
 #### Heap Example
 
