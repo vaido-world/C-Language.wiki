@@ -7,7 +7,7 @@ When the string data types are declared as character arrays (`char name[];`), th
 if it’s a global or static variable then stored in **data segment**.  
 ```
 
-char string[]; // Global variable, stored in the data segment.
+char string[];        // Global variable, stored in the data segment.
 char static string[]; // Global variable with static attribute, stored in the data segment.
 
 
