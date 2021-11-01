@@ -12,7 +12,7 @@ char static string[]; // Stored in the data segment, not only global variable bu
 
 int main(){
 
-
+return 0;
 }
 ```
 
