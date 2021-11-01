@@ -20,7 +20,7 @@ int main(){
   return 0;
 }
 ```
-
+Memory layout reference: https://www.geeksforgeeks.org/memory-layout-of-c-program/
 
 #### Stack Example
 In this example, the variable is allocated on the Stack Memory via Stack Memory allocation method.
