@@ -1,4 +1,3 @@
-`~S~t~r~i~n~g~`
 ### Syntax: `char[] name_of_the_string` 
 
 String data type is a character array that is commonly referred as a string of characters or a sequence of characters.
@@ -25,3 +24,9 @@ char str[4] = {‘G’, ‘f’, ‘G’, '\0'}; /* '\0' is string terminator */
 #### Heap Example
 
 https://www.geeksforgeeks.org/storage-for-strings-in-c/
+
+
+
+
+***
+`~S~t~r~i~n~g~`
