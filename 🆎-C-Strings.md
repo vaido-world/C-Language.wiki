@@ -12,8 +12,8 @@ char static string[]; // Global variable with static attribute, stored in the da
 
 
 int main(){
-
-
+  char string[];  //Local variable, stored in the stack segment.
+  char string[];  //Local variable with static attribute, stored in the data segment.
 
   return 0;
 }
