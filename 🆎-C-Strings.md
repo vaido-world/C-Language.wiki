@@ -8,7 +8,8 @@ if it’s a global or static variable then stored in **data segment**.
 ```
 
 char string[]; // Global variable, stored in the data segment.
-char static string[]; // Stored in the data segment, not only global variable but also with static attribute.
+char static string[]; // Global variable with static attribute, stored in the data segment.
+
 
 int main(){
 
