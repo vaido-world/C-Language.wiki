@@ -1,10 +1,20 @@
-### Syntax: `char[] name_of_the_string` 
+### Syntax: `char name_of_the_string[]` 
 
 String data type is a character array that is commonly referred as a string of characters or a sequence of characters.
 
 The string data type can be defined as mutable and immutable through the runtime.  
-When the string data types are declared as character arrays (`char[] name;`), then string is stored in a **stack segment**.  
+When the string data types are declared as character arrays (`char name[];`), then string is stored in a **stack segment**.  
 if it’s a global or static variable then stored in **data segment**.  
+```
+
+char static string[]; // Global variable, stored in the data segment.
+char static string[]; // Stored in the data segment, not only global variable but also with static attribute.
+
+int main(){
+
+
+}
+```
 
 
 #### Stack Example
