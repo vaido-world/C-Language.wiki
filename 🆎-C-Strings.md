@@ -2,6 +2,7 @@
 
 String data type is a character array that is commonly referred as a string of characters or a sequence of characters.
 
+The String data type can be defined as mutable and immutable through the runtime.
 #### Stack Example
 In this example, the variable is allocated on the Stack Memory via Stack Memory allocation method.
 ```
