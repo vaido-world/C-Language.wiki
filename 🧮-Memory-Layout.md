@@ -9,4 +9,6 @@ This segment can be further classified into:
 
 For instance, the global string defined by `char s[] = “hello world”` in C and a C statement like `int debug=1` outside the main (i.e. global) would be stored in the **initialized read-write area**. 
 
+And a global C statement like `const char* string = “hello world”` makes the string literal `“hello world”` to be stored in the **initialized read-only area** and the _character pointer variable string_ in the **initialized read-write area**.
+
 https://www.geeksforgeeks.org/memory-layout-of-c-program/
