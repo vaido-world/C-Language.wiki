@@ -2,8 +2,10 @@
 
 String data type is a character array that is commonly referred as a string of characters or a sequence of characters.
 
-The String data type can be defined as mutable and immutable through the runtime.  
-When strings are declared as character arrays (`char[] name;`), then string is stored in a stack segment.
+The string data type can be defined as mutable and immutable through the runtime.  
+When the string data types are declared as character arrays (`char[] name;`), then string is stored in a **stack segment**.  
+if it’s a global or static variable then stored in **data segment**.  
+
 
 #### Stack Example
 In this example, the variable is allocated on the Stack Memory via Stack Memory allocation method.
