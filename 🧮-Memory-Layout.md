@@ -15,5 +15,6 @@ And a global C statement like `const char* string = “hello world”` makes the
 ## Footnotes
 https://www.geeksforgeeks.org/memory-layout-of-c-program/  
 https://www.youtube.com/watch?v=MKwe8WVJVzM  (9. Memory Layout Padraic Edgington)  
+https://www.youtube.com/watch?v=jKcg3ze10Hk  (Understanding Static, Stack, and Heap Memory Regions (Examples in C) Jonathan Muckell)
 
 
