@@ -11,7 +11,7 @@ For instance, the global string defined by `char s[] = “hello world”` in C a
 
 And a global C statement like `const char* string = “hello world”` makes the string literal `“hello world”` to be stored in the **initialized read-only area** and the _character pointer variable string_ in the **initialized read-write area**.
 
-![https://raw.githubusercontent.com/vaido-world/C-Language-Tutorial/master/images/wiki/adrawing.svg](https://raw.githubusercontent.com/vaido-world/C-Language-Tutorial/master/images/wiki/drawing.svg)
+![https://raw.githubusercontent.com/vaido-world/C-Language-Tutorial/master/images/wiki/adrawing.svg](https://raw.githubusercontent.com/vaido-world/C-Language-Tutorial/master/images/wiki/drawing.svg?updated)
 
 ## Footnotes
 https://www.geeksforgeeks.org/memory-layout-of-c-program/  
