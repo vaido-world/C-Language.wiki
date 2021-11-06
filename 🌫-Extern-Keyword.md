@@ -9,7 +9,7 @@ after compilation, during objects linkage (before making executable object file)
 ```
 #include <stdio.h>
 #include "somefile.h" // external object with defined variable.
-extern int var;
+extern int var;  // Declare requirement of external variable
 int main(void)
 {
  var = 10; //redefined external variable into local variable
