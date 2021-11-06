@@ -8,11 +8,11 @@ after compilation, during objects linkage (before making executable object file)
 ### file.c (Source code of the First .o Object File)
 ```
 #include <stdio.h>
-#include "somefile.h"
+#include "somefile.h" // 
 extern int var;
 int main(void)
 {
- var = 10;
+ var = 10; //redefined external variable into local variable
  printf("%i", var);
  return 0;
 }
