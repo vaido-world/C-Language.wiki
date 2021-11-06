@@ -20,6 +20,7 @@ int main(void)
 
 ### somefile.h (Source code of the Second .o Object File)
 ```
+// int var; // External variable is always initialized to 0
 int var = 15; // The external variable 
 ```
 
