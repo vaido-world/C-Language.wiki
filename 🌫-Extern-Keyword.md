@@ -5,6 +5,31 @@ Extern keyword simply tells the linker that a variable or function is declared a
 after compilation, during objects linkage (before making executable object file).
 
 
+### file.c (Source code of the First .o Object File)
+```
+#include <stdio.h>
+#include "somefile.h"
+extern int var;
+int main(void)
+{
+ var = 10;
+ printf("%i", var);
+ return 0;
+}
+```
+
+### somefile.h (Source code of the Second .o Object File)
+```
+int var = 15;
+```
+
+### Compile and results
+`gcc file.c`
+`tcc -run file.c`
+
+```
+10
+```
 
 ## Footnotes
 https://stackoverflow.com/questions/496448/how-to-correctly-use-the-extern-keyword-in-c/499330#499330
