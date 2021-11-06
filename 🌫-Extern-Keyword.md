@@ -2,7 +2,12 @@ Extern keyword is used to declare a variable that is outside the file and is def
 Extern keyword simply tells the linker that a variable or function is declared and defined outside this relocatable object. 
  
 If the variable is not found as declared in the external source file,  
-linker produces an error saying that `Symbol is not defined`.   
+linker produces an error saying that `Symbol is not defined`, 
+* `tcc:  error:undefined symbol` 
+* ```
+  gcc: `undefined reference to `var'`.   
+  error: ld returned 1 exit status
+  ```
 
 This error means that the linker did not find external variable in other relocatable objects.
 
