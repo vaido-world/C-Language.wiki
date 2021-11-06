@@ -12,7 +12,8 @@ linker produces an error saying that `Symbol is not defined`,
   error: ld returned 1 exit status
   ```
 
-This error means that the linker did not find external variable in other relocatable objects.
+This error means that the linker did not find external variable in other relocatable objects.  
+Declaring variable without definition, the default value is set to 0  of int variable, instead of random integer.
 
 `extern` tells the compiler that this data is defined somewhere and will be connected with the linker from other produced relocatable object 
 after compilation, during objects linkage (before making executable object file).
