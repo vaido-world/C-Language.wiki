@@ -8,7 +8,7 @@ after compilation, during objects linkage (before making executable object file)
 ### file.c (Source code of the First .o Object File)
 ```
 #include <stdio.h>
-#include "somefile.h" // 
+#include "somefile.h" // external object with defined variable.
 extern int var;
 int main(void)
 {
