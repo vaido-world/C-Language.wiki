@@ -1,3 +1,5 @@
+**Type of keyword:** for notice and error generation in c programs
+
 Extern keyword is used to declare a variable that is outside the file and is defined in another file.  
 Extern keyword simply tells the linker that a variable or function is declared and defined outside this relocatable object. 
 Extern keyword is simply a contract between other Relocatable Objects, stating that variable or function is to be found (declared) in any other compiled Relocatable Objects during the process of Relocatable Objects linkage.
