@@ -1,0 +1,1 @@
+Extern keyword is used to declare a variable that is outside the file and is defined in another file.
