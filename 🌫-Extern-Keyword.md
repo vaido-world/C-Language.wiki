@@ -20,7 +20,7 @@ int main(void)
 
 ### somefile.h (Source code of the Second .o Object File)
 ```
-int var = 15; // This is considered external variable 
+int var = 15; // The external variable 
 ```
 
 ### Compile and results
