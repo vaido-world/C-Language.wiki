@@ -1,4 +1,4 @@
-**Type of keyword:** for notice and error generation in c programs, declaration of external variables/functions requirement.
+**Type of keyword:** for notice and error generation in c programs, declaration of external variables/functions requirement in the source code file.
 
 Extern keyword is used to declare a variable that is outside the file and is defined in another file.  
 Extern keyword simply tells the linker that a variable or function is declared and defined outside this relocatable object. 
