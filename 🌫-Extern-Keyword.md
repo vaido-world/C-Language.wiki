@@ -1,6 +1,8 @@
 Extern keyword is used to declare a variable that is outside the file and is defined in another file.  
 Extern keyword simply tells the linker that a variable or function is declared and defined outside this relocatable object. 
- 
+Extern keyword is simply a contract between other Relocatable Objects, stating that variable or function is to be found in other compiled object.
+> Note: Relocatable object file is assembly version of the source code, produced from the source code file.
+
 If the variable is not found as declared in the external source file,  
 linker produces an error saying that `Symbol is not defined`, 
 * `tcc:  error:undefined symbol` 
