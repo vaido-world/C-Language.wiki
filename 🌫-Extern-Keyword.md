@@ -33,3 +33,4 @@ int var = 15;
 
 ## Footnotes
 https://stackoverflow.com/questions/496448/how-to-correctly-use-the-extern-keyword-in-c/499330#499330
+https://www.geeksforgeeks.org/understanding-extern-keyword-in-c/
