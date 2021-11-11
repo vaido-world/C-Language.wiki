@@ -50,5 +50,5 @@ int var = 15; // The external variable
 
 ## Footnotes
 https://stackoverflow.com/questions/496448/how-to-correctly-use-the-extern-keyword-in-c/499330#499330
-https://www.geeksforgeeks.org/understanding-extern-keyword-in-c/
+https://www.geeksforgeeks.org/understanding-extern-keyword-in-c/  
 https://faq.cprogramming.com/cgi-bin/smartfaq.cgi?answer=1321396234&id=1043284376
