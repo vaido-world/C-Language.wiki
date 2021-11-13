@@ -1,3 +1,5 @@
+❌ Never use this in your code.
+
 This is an invalid and ongoing discussion on what will happen if string without null terminator is introduced in the code.
 ```
 void main(){
