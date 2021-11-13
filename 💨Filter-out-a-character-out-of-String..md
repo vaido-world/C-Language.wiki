@@ -1,4 +1,5 @@
-This is incomplete discussion on how to filter out a String.
+This is incomplete discussion on how to filter out a String.    
+Warning! The below implementation has a buffer size which can cause buffer overflow.  
 
 ```
 #include <stdio.h>
