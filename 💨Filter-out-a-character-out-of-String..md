@@ -1,5 +1,5 @@
 This is incomplete discussion on how to filter out a String.    
-Warning! The below implementation has a buffer size which can cause buffer overflow.  
+Warning! The below implementation has a static buffer size which can cause buffer overflow.  
 
 ```
 #include <stdio.h>
